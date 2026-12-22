@@ -1,0 +1,2 @@
+class NoParametersFoundError(Exception):
+    pass

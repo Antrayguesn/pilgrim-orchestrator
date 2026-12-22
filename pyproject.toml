@@ -1,0 +1,46 @@
+[project]
+name = "pilgrim-orchestrator"
+version = "0.0.1"
+description = ""
+readme = "README.md"
+authors = [
+    { name = "Aigyre Consult", email = "nicolas.antraygues@gmail.com" }
+]
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/antrayguesn/pilgrim-orchestrator"
+
+[project.optional-dependencies]
+flask = ["Flask>=3.0"]
+
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+    "uv>=0.14.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",  # Erreurs pycodestyle
+    "F",  # Pyflakes : erreurs Python
+    "I",  # Isort : organisation des imports
+    "N",
+    "S",
+    "C4",
+    "T20",
+    "B",      # Bugbear : pièges et erreurs potentielles
+    "UP",     # Modernisation Python
+    "SIM",    # Simplification du code
+    "ARG",
+    "PL"
+]
